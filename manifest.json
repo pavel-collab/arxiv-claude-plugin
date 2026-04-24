@@ -1,0 +1,15 @@
+{
+  "name": "arxiv-assistant",
+  "version": "0.1.0",
+  "description": "ArXiv paper monitoring, classification, scoring, and Telegram notifications",
+  "skills": [
+    {"name": "arxiv-import",   "path": "skills/arxiv-import/SKILL.md"},
+    {"name": "arxiv-classify", "path": "skills/arxiv-classify/SKILL.md"},
+    {"name": "arxiv-notify",   "path": "skills/arxiv-notify/SKILL.md"},
+    {"name": "arxiv-status",   "path": "skills/arxiv-status/SKILL.md"},
+    {"name": "arxiv-review",   "path": "skills/arxiv-review/SKILL.md"}
+  ],
+  "hooks": "hooks/hooks.json",
+  "tools_dir": "tools/",
+  "credentials_template": "tools/.credentials.example"
+}
